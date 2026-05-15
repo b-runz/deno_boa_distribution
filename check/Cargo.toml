@@ -1,0 +1,8 @@
+[package]
+name = "check"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+# Resolved to our Boa-backed shim via [patch.crates-io] in the workspace root.
+v8 = "147.4.0"

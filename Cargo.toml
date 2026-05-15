@@ -1,0 +1,9 @@
+[workspace]
+members = ["check"]
+resolver = "2"
+
+[patch.crates-io]
+# Redirect `v8` to our Boa-backed shim.
+# The shim crate is named "v8" (required for [patch] to match).
+# NOTE: after pushing deno_boa to GitHub, `cargo build` here resolves it via git dep.
+v8 = { git = "https://github.com/b-runz/deno_boa" }
